@@ -1,0 +1,257 @@
+measure,location,sex,age,cause,metric,year,val,upper,lower
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,1990,2608.51863657111,3071.4528984581298,2263.04846238185
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,1990,4439.37909039793,5182.88660696203,3916.3836751777703
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,1991,2608.16515314001,3016.08177620597,2301.05942303434
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,1991,4499.7842105204,5168.03131270913,3986.77608340376
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,1992,2610.13138337533,2970.70122348924,2328.4685129928
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,1992,4559.20125004659,5209.82513259802,4062.0260750312
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,1993,2614.34864064441,2966.93000271731,2344.22171654384
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,1993,4616.435781448859,5266.32571189867,4116.2812616885
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,1994,2620.98651992137,2961.2174537191004,2348.89373185735
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,1994,4670.049308959729,5301.73018699539,4147.40799958853
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,1995,2629.9142583264,2974.51789149005,2348.4898388124698
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,1995,4719.161274151859,5350.11789144199,4179.63305425959
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,1996,2645.7177481203303,2975.6672840759697,2369.6042390142597
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,1996,4774.52544445719,5398.17535833133,4221.80879935785
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,1997,2668.66948033076,3021.5213598904797,2394.6448024433803
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,1997,4839.16225066364,5467.86387995927,4278.62132465582
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,1998,2692.23746469914,3049.98276259874,2412.11232953629
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,1998,4900.39049718149,5544.08664679082,4326.04358791377
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,1999,2709.9399624406,3059.39524161643,2416.48955316304
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,1999,4945.93183809726,5606.27263669948,4335.34598172641
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2000,2715.42375153593,3089.2290238514397,2405.04003722881
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2000,4963.33642405605,5645.4810878527705,4323.17614650582
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2001,2693.97036944884,3049.45351319266,2407.0002092844397
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2001,4918.42448554907,5562.88316171635,4357.92809658633
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2002,2645.02485058744,2968.67931397484,2388.29882166303
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2002,4808.85173941832,5438.69522631162,4308.342712181759
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2003,2583.79372401831,2870.66115966669,2350.7623570775
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2003,4670.301677837279,5278.2825843131095,4221.19207032784
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2004,2525.28700848902,2791.04484267258,2305.65727149521
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2004,4538.49994737173,5104.65190875007,4094.3996103625
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2005,2484.45712615379,2756.42995986797,2257.36260608163
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2005,4448.79043315975,5012.75392360269,4006.5296888533603
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2006,2451.38569626661,2705.10496595088,2241.35752244249
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2006,4384.45561418074,4933.93073938668,3965.6713325963196
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2007,2411.28280340508,2658.71910303732,2199.59307574
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2007,4313.21967306233,4880.11158426943,3891.5823915935
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2008,2372.30544434968,2632.89688308278,2147.78158151026
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2008,4247.37210870869,4832.06242821911,3819.1221152575795
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2009,2342.54950561966,2619.5846370366,2107.61593115651
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2009,4199.44897861613,4776.54027396921,3752.9358051188196
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2010,2330.1738595687198,2650.17751303909,2088.47008234207
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2010,4181.75998272195,4803.51891465041,3695.94685896387
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2011,2335.87497246234,2647.48817854582,2098.3083608515
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2011,4202.71204964121,4810.71615900616,3735.0472893793703
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2012,2351.43321770069,2650.96169713472,2109.99642590131
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2012,4250.87282896607,4876.33609224862,3781.3812638567797
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2013,2371.72064122411,2675.62759939201,2112.7720419718303
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2013,4309.4247703656,4966.31673093486,3809.7772520511
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2014,2391.59581481782,2702.43413846331,2123.24203789826
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2014,4361.42177507444,5058.61761150546,3826.2181850321203
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2015,2405.91467441962,2735.48974727256,2121.17910773923
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2015,4390.27754187173,5112.59746451362,3844.20340510508
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2016,2422.14854971166,2750.8385332808803,2133.74854956443
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2016,4403.638721037089,5146.94946603032,3842.06275427076
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2017,2448.68997154368,2795.70666139688,2155.21939172874
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2017,4421.93662916866,5177.73915321633,3870.98673717742
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2018,2481.72348440704,2888.86489102841,2160.56210855292
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2018,4447.34019529078,5175.4972018238195,3834.17190956497
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2019,2517.30021764933,2971.87250737956,2159.46294559013
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2019,4481.80915315956,5319.11814226147,3798.8530592340303
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2020,3139.1301104937097,4124.03484921112,2375.39281854545
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2020,5730.42764578881,7578.30121830431,4291.44138651096
+Incidence,Canada,Male,Age-standardized,Depressive disorders,Rate,2021,3265.73651439122,4369.0060292729395,2445.22695595113
+Incidence,Canada,Female,Age-standardized,Depressive disorders,Rate,2021,6001.40808681029,7921.16589222995,4428.667442131929
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,1990,2826.16873077349,3339.7994911552,2453.38680892691
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,1990,4752.23254574432,5518.05692382851,4209.05798869262
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,1991,2820.951061495,3269.63149309761,2493.82571938137
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,1991,4799.76620719954,5484.52369081961,4270.864075708851
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,1992,2818.04330304107,3222.9710352141,2521.5633117843
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,1992,4847.460094535129,5486.60129585383,4349.48464441481
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,1993,2818.59354982269,3185.1386595582303,2537.27972570525
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,1993,4895.86424022085,5554.24587994731,4405.68740513931
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,1994,2823.43600163287,3175.9437191761804,2538.53786768106
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,1994,4945.18861471946,5553.80202954111,4432.01102828131
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,1995,2832.77974645363,3200.41765733926,2537.1708999645903
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,1995,4994.56107184144,5622.34818104725,4450.16876560707
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,1996,2851.05873622374,3194.12393083797,2564.7277212818
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,1996,5053.70035522602,5657.74267225667,4493.967525382301
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,1997,2877.29400126439,3236.02469093828,2588.08489829525
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,1997,5122.74946461728,5779.27636673194,4549.216542062471
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,1998,2904.7017475241,3270.12607166856,2600.78118779565
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,1998,5189.22800904162,5840.786155573051,4601.21737499296
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,1999,2926.54539971271,3307.63419752488,2608.15240744338
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,1999,5241.08010814364,5919.13943755129,4613.47099043625
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2000,2935.27148049996,3329.8866504841,2592.19861565854
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2000,5264.37809171292,5969.73227354259,4615.3287556051
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2001,2911.2451660955703,3278.46587365513,2615.32151360953
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2001,5212.4202751487,5884.40369929408,4638.7654002563495
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2002,2851.34983310335,3176.00948593278,2586.61022643636
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2002,5076.76880569283,5673.81918383486,4580.548431861281
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2003,2775.78539395713,3057.1082557154,2542.31298042464
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2003,4903.7113563929,5497.52297961842,4451.25074427812
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2004,2704.7955775169003,2971.58371556558,2488.47981325681
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2004,4740.60123087143,5286.90125980286,4330.79727969336
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2005,2657.45904123839,2927.02824059371,2440.1081569396797
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2005,4633.829488114,5175.88208363426,4213.9214102062
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2006,2622.5808628271197,2881.92175297974,2420.77355920992
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2006,4563.6381415341,5083.42005098106,4189.65621988364
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2007,2580.7684238831603,2828.55400309943,2375.74156637521
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2007,4486.92660532558,5017.84598783544,4123.31790809621
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2008,2539.54226994053,2795.79729438277,2330.00900299323
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2008,4415.284298347799,4926.52332137305,4029.3098091593197
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2009,2506.96503801982,2789.72157399272,2286.05201182905
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2009,4360.616686963071,4893.27745521974,3955.8075877054303
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2010,2490.8529761367,2802.86371734516,2263.57038805851
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2010,4334.5407452707495,4896.62703377108,3912.64234322966
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2011,2490.75111025581,2792.07265771078,2272.8836476104098
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2011,4342.5728430606,4877.8262378850595,3925.8742203263196
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2012,2498.59765747804,2783.94983035945,2277.98670365366
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2012,4372.65012204109,4894.11405906697,3973.5747908110498
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2013,2509.78446333527,2791.90888395681,2286.5946383638097
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2013,4410.55530529766,4945.79435162922,3997.4005428666
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2014,2520.30497424864,2810.53363711104,2288.0284823386
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2014,4441.7050063185,4988.32110036974,4011.7074792426397
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2015,2526.14113601273,2832.41549255238,2261.54969240655
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2015,4452.13736383938,5029.46747367158,3985.7132447162603
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2016,2534.8976818629203,2841.9862675785603,2282.20747137274
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2016,4447.42129944981,5044.275566416441,3982.24001097773
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2017,2555.30953006758,2881.44652769734,2287.65926399219
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2017,4446.68232305107,5071.72029866469,3959.75181723427
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2018,2584.10182088417,2949.29499725369,2293.23656370576
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2018,4455.87329684574,5142.39269142196,3934.52597958964
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2019,2618.6757384626403,3041.27867091753,2284.80402885421
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2019,4480.73137633478,5242.68715293274,3892.0403174033004
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2020,3213.39125697735,4166.32715253949,2480.74756351807
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2020,5642.0176562917295,7337.09203010128,4308.10284411633
+Incidence,Canada,Male,All ages,Depressive disorders,Rate,2021,3351.81678978908,4456.4919027632395,2556.47127976475
+Incidence,Canada,Female,All ages,Depressive disorders,Rate,2021,5932.36969570602,7713.515485595291,4445.756028669471
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,1990,296476.77680443734,333806.3213919105,261519.25299905462
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,1990,314512.8618065869,354615.634882926,277989.32050292444
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,1991,296403.87329294626,332063.0525168217,262478.4082765012
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,1991,313753.3588699718,352892.9790837908,278520.58238697605
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,1992,296196.53087683907,332017.8673456711,264139.4146160812
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,1992,312941.81302006927,352294.58362727135,278619.8009233357
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,1993,295822.9727565568,332660.82108447823,263442.5211701086
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,1993,312057.4808949482,350718.98857442854,277979.05411069846
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,1994,295255.06840319326,332172.34631885064,262143.8596204333
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,1994,311092.2036286726,349263.86858909595,276497.6248294021
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,1995,294466.9302264082,331360.3035723574,261778.32924417447
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,1995,310027.34581674327,348787.750203374,274829.7014425817
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,1996,293441.34995653824,329205.0020393828,261122.91780790372
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,1996,308911.1927298569,346071.68215481023,274622.2554278837
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,1997,292229.6932263723,326236.91156080656,260242.183428658
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,1997,307762.47878066695,344936.62824361824,273955.2423634608
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,1998,290966.4994577575,323860.3692944631,259462.50539282957
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,1998,306619.1419727926,345932.5517656808,272983.3856601202
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,1999,289708.3766899275,322329.3311849761,257266.9494996311
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,1999,305460.1044372287,345911.1814534042,270288.3387155356
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2000,288511.700750336,323466.4723713342,255910.64504468988
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2000,304245.3480654248,345945.5888532602,267304.828790646
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2001,287519.68507194024,322229.57783280907,256382.83531409
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2001,303048.41850860196,341597.5743940524,268030.7567013253
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2002,286749.9960212076,320891.33311388094,255582.68458564117
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2002,301946.0482814905,340032.5886890285,266868.16662336304
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2003,286128.42337934993,319455.387512103,254677.59817325906
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2003,300942.2009633605,339107.57512176095,266236.84256172326
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2004,285589.8046846764,318997.1266721207,254747.35122275102
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2004,300067.16616203333,338838.57920374564,266201.3379043216
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2005,285042.1156319597,320052.4383726086,253950.3894871272
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2005,299318.9549435953,337330.4108969156,265877.33779538266
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2006,284548.18978418806,318062.62232556514,253795.82547798415
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2006,298728.17250401597,335212.3356138289,264973.6488597364
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2007,284189.093524804,317407.8686840105,253864.62679246446
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2007,298287.86933014344,333468.8398956792,264228.57226710586
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2008,283905.5550781988,317066.3826116574,254042.2640376467
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2008,297920.57693245326,331698.7878484861,263662.9530584768
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2009,283612.8924416186,316682.3017928576,254088.05945199533
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2009,297546.00352310756,332049.45062849205,263650.1010056704
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2010,283302.8829558071,317790.1913124782,253320.187592236
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2010,297145.18797906744,332442.0652978633,264080.89262924535
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2011,283023.39202780905,315997.35004423175,253315.4831345892
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2011,296753.73267660657,331877.2847576782,263212.75774270523
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2012,282764.18832992186,314256.656616003,252828.36116162248
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2012,296356.7668584314,331050.45910483017,263401.25990651606
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2013,282496.28326806205,314056.92636563495,252217.35059899522
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2013,295935.7981701967,330249.4302304667,263187.8087159612
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2014,282199.1489745053,313658.6563198165,251828.67904326975
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2014,295484.8485629075,331121.48703647516,262926.77313667577
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2015,281857.4379787066,314898.23832636914,252515.18968486803
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2015,294987.55084581004,330519.6982295229,261835.32856955542
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2016,281411.8572175622,312953.9734563412,252496.29180808482
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2016,294430.5773603628,328173.223611205,261541.941065148
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2017,280840.2162573614,312798.1766940073,251358.5145463224
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2017,293807.9007862142,326890.09639310604,260876.7900465738
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2018,280203.9390731188,312995.17062093347,250728.26492515724
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2018,293138.7032004915,326070.3534942941,260659.42859129404
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2019,279555.4526070701,313119.6058225645,249120.15563517672
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2019,292417.1750542544,327000.26573601813,260113.14694401983
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2020,284186.95493705664,316816.5735213892,254918.02337157566
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2020,296904.64314645395,334960.4881673184,265848.33324363636
+Incidence,Canada,Male,All ages,Respiratory infections and tuberculosis,Rate,2021,286081.0193670136,317465.7207780036,257214.29474011698
+Incidence,Canada,Female,All ages,Respiratory infections and tuberculosis,Rate,2021,298698.6074235769,332167.1460032006,266391.8532723887
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,1990,311135.0303202137,351799.0691561318,274774.84355382755
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,1990,334035.9834945914,374748.2140755632,293612.0048789699
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,1991,311251.8300650048,349338.28451839683,275917.7119443471
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,1991,333733.80627995817,374231.5275620138,294964.6533858458
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,1992,311334.9194455758,348674.44620143675,277399.4006813089
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,1992,333472.140535504,374899.26423668384,294543.96599384333
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,1993,311383.15702971834,348566.0728936363,277728.2197012517
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,1993,333260.0494910924,376721.7209850358,295187.8946594781
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,1994,311395.4015162528,347730.9297574578,276600.2974944692
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,1994,333106.5956879629,377081.95747729373,295142.2939209007
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,1995,311370.512236097,347466.2308300855,276592.9897252933
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,1995,333020.8419787087,378134.84966028546,294179.7965936522
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,1996,311270.29821940075,347994.1340131312,276881.55630312965
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,1996,333007.1364129082,375200.9966397698,295080.3284917634
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,1997,311093.28792154696,348393.7354680226,276984.96048461576
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,1997,333043.4363467815,375860.399995026,295751.4591786129
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,1998,310893.4186138469,348623.7306331744,276305.7904830375
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,1998,333099.219800208,373408.73065530957,294783.4775144936
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,1999,310724.6273141536,348286.1443960421,276566.0395376254
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,1999,333143.9648146725,373246.949757392,293261.35423653794
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2000,310640.8512867342,348206.9850578695,276420.9176870337
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2000,333147.14882842137,375549.6450064188,291684.68021080905
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2001,310697.19383579335,347337.14698263165,276304.2973343268
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2001,333094.34869096923,374731.0515618428,292763.7783960338
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2002,310864.76692959206,348426.95418672456,276360.2053317848
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2002,333007.78073092643,375002.74892023817,293210.46637770074
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2003,311071.52073849156,346883.560535135,276077.4094832493
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2003,332911.8832031213,374147.86985591287,295254.3984491747
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2004,311245.405370484,347250.5747604613,275441.046497538
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2004,332831.09513485705,373598.2617214308,296006.4383252798
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2005,311314.37117598637,348133.2028688892,274432.4550710292
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2005,332789.8550154631,374501.3706090085,293186.9175857371
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2006,311258.20154028665,347593.782566974,275138.9800552941
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2006,332793.1433643462,374047.1093751665,293781.90467414644
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2007,311133.72348656907,348430.4715143136,276853.98446940066
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2007,332820.7816929601,373111.88289241,295020.2440912221
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2008,310984.4519424484,348720.1014499628,277200.42362035986
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2008,332859.4699455597,372033.5532607301,295321.0406510656
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2009,310853.90182590473,348746.67710353,276333.6628829589
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2009,332895.90797773283,371338.3590401383,295746.9385826144
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2010,310785.5882570889,349253.0886951651,276260.01693593827
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2010,332916.79594058776,372566.0031187233,295996.1885053731
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2011,310798.65476713347,349903.40647543385,275872.5148677681
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2011,332925.9468575228,372304.397407581,296572.04749283503
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2012,310861.63756735326,349007.82903001225,277295.21105293784
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2012,332934.6174699184,372119.7861466628,295592.3190511334
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2013,310942.140722603,348716.3940977074,277286.36193390115
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2013,332940.6729345232,372225.5075150577,295410.330396757
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2014,311007.76838369144,350239.628054234,276150.8880506906
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2014,332941.9782881124,372643.5989410572,294549.1568611879
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2015,311026.1246006529,351726.57024663826,275564.3548899846
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2015,332936.398741842,372105.6582300864,294044.86552612716
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2016,310945.160671886,350020.54337714467,276022.7546693377
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2016,332890.91334438144,373121.0681397884,294164.7504009606
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2017,310783.2259610296,350814.54400295654,275491.14516764163
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2017,332805.2507690948,373781.1372344834,293845.9887040084
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2018,310613.5219795053,350954.33356409724,274342.4592851321
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2018,332726.4003670501,373572.49138757645,293028.9222729004
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2019,310509.2503538941,350808.1164128925,273503.65777120384
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2019,332701.3512119621,374439.4592671034,291686.5121448747
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2020,315752.94742748735,357017.09952560544,283869.336909891
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2020,338248.9745208394,381373.80233093776,297684.473128325
+Incidence,Canada,Male,Age-standardized,Respiratory infections and tuberculosis,Rate,2021,318235.6973960193,356405.3782863407,284256.94077878783
+Incidence,Canada,Female,Age-standardized,Respiratory infections and tuberculosis,Rate,2021,340459.0157994128,383038.36105174903,300815.23395661404
